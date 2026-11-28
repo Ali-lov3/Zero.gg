@@ -1,6 +1,7 @@
 local slugs = {
     [286090429] = "arsenal",
-    [155615604] = "prisonlife"
+    [155615604] = "prisonlife",
+    [114234929420007] = "bloxstrike"
 }
 
 local slug = slugs[game.PlaceId]
@@ -45,11 +46,12 @@ Ophyn.new({
     Website = "false",
     SupportedGames = {
         [286090429] = true,
-        [155615604] = true
+        [155615604] = true,
+        [114234929420007] = true
     },
     KeySystem = {
         URL = "https://discord.gg/Ve8xjGzGG4",
-        SaveKey = false,
+        SaveKey = true,
         Key = function(key)
             key = tostring(key or ""):gsub("%s+", "")
             if key == "" then
